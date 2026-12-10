@@ -27,6 +27,21 @@
     <img src="https://img.shields.io/badge/PWA-Desktop_%E2%86%94_Mobile-38BDF8?style=flat-square&logo=pwa&logoColor=white&labelColor=0D262E" alt="PWA Multiplataforma" />
   </p>
 
+  <!-- Banner de Comunidade: Visualizações, Estrelas e Seguidores -->
+  <p>
+    <a href="https://github.com/Finance-SOS" target="_blank">
+      <img src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FFinance-SOS&label=Visualiza%C3%A7%C3%B5es&countColor=%2322A3A6&labelColor=%230D262E&style=for-the-badge" alt="Visualizações do perfil Finance-SOS" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/orgs/Finance-SOS/repositories" target="_blank">
+      <img src="https://img.shields.io/github/stars/Finance-SOS?style=for-the-badge&logo=github&logoColor=white&label=Estrelas&color=156773&labelColor=0D262E" alt="Total de estrelas na organização Finance-SOS" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Finance-SOS" target="_blank">
+      <img src="https://img.shields.io/github/followers/Finance-SOS?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&color=059669&labelColor=0D262E" alt="Seguidores da organização Finance-SOS" />
+    </a>
+  </p>
+
 </div>
 
 ---
