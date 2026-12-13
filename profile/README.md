@@ -92,7 +92,7 @@ Nosso objetivo é substituir planilhas complexas por uma experiência moderna, r
 
 - **Arquitetura unificada:** uma única camada de serviços, validação, criptografia e modelos compartilhada entre o servidor **Express 5** e as **12 funções serverless na Vercel**.
 - **Mobile nativo & automação:** app **Android (Capacitor 9)** com bundle embarcado offline-first, integração ao **Android Credential Manager**, otimização **R8** e builds/releases automatizados com `SHA256SUMS.txt` via GitHub Actions.
-- **Qualidade contínua:** TypeScript `strict: true`, suíte automatizada com **Vitest (26 arquivos / 166 testes)** e pipeline de CI com auditoria periódica de vulnerabilidades (`0 vulnerabilities`).
+- **Qualidade contínua:** TypeScript `strict: true`, suíte automatizada com **Vitest (27 arquivos / 172 testes)** e pipeline de CI com auditoria periódica de vulnerabilidades (`0 vulnerabilities`).
 
 ---
 

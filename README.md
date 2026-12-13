@@ -37,12 +37,20 @@
 
 ```text
 .github/
+├── ISSUE_TEMPLATE/
+│   ├── bug_report.yml          # Formulário padrão de relato de bugs
+│   ├── config.yml              # Links de contato e reporte de segurança
+│   └── feature_request.yml     # Formulário padrão de sugestão de melhorias
 ├── profile/
 │   ├── assets/
 │   │   ├── banner-dark.svg     # Banner Ocean Teal (modo escuro)
 │   │   └── banner-light.svg    # Banner Ice-Mist (modo claro)
 │   └── README.md               # Perfil público exibido em github.com/Finance-SOS
-└── README.md                   # Documentação deste repositório
+├── CODE_OF_CONDUCT.md          # Código de Conduta da organização
+├── CONTRIBUTING.md             # Guia de contribuição e padrões de commit
+├── PULL_REQUEST_TEMPLATE.md    # Checklist padrão de Pull Requests
+├── README.md                   # Documentação deste repositório
+└── SECURITY.md                 # Política unificada de segurança & LGPD
 ```
 
 ## 🔗 Links Principais

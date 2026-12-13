@@ -1,0 +1,50 @@
+name: Relatar Bug
+description: Informe um comportamento inesperado ou falha técnica para nos ajudar a corrigir.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por relatar um problema! Se for uma **vulnerabilidade de segurança**, por favor **não abra uma issue pública** — utilize GitHub Security Advisories.
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do problema
+      description: Explique de forma clara o que aconteceu.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      description: Liste os passos mínimos para reproduzir o comportamento.
+      placeholder: |
+        1. Acesse '...'
+        2. Clique em '...'
+        3. Veja o erro
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      description: O que você esperava que acontecesse?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plataforma
+      options:
+        - Web (Desktop)
+        - Web / PWA (Mobile)
+        - App Android Nativo (APK)
+        - Landing Page (Finance-OS-LP)
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Navegador / Dispositivo / Versão
+      placeholder: "Ex.: Chrome 131 no Windows 11 / Android 15"

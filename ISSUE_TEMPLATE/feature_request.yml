@@ -1,0 +1,38 @@
+name: Sugerir Melhoria
+description: Proponha uma nova funcionalidade ou aprimoramento de experiência.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Qual problema ou necessidade essa melhoria resolve?
+      description: Descreva o contexto de uso atual.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Como você imagina o comportamento ideal?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área relacionada
+      options:
+        - Dashboard & Caixa ao Vivo
+        - Faturas, Receitas & Importação CSV/OFX
+        - Assistente Financeiro 100% Local
+        - Compras Futuras & Metas de Economia
+        - App Android Nativo & PWA
+        - Segurança, Privacidade & LGPD
+        - Landing Page / Documentação
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Contexto adicional
+      description: Referências, capturas de tela ou alternativas consideradas.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar Vulnerabilidade de Segurança
+    url: https://www.osfinance.com.br/privacidade
+    about: Nunca abra issues públicas para falhas de segurança. Use Security Advisories ou os canais oficiais.
+  - name: Acessar Finance OS
+    url: https://www.osfinance.com.br/
+    about: Acesse a plataforma Finance OS em produção.

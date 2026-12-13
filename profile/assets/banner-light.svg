@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-labelledby="bannerLightTitle bannerLightDesc">
+  <title id="bannerLightTitle">Finance OS v3.0 — Controle financeiro pessoal em Bento Grid Ocean Teal</title>
+  <desc id="bannerLightDesc">Banner claro da organização Finance-SOS destacando o Finance OS v3.0 com Web, PWA, App Android, Assistente Local, sincronização em tempo real e 40 controles de Segurança e LGPD.</desc>
   <defs>
     <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#f4f9fa" />
