@@ -73,9 +73,13 @@ Nosso objetivo é substituir planilhas complexas por uma experiência moderna, r
 
 | Projeto | Descrição | Acesso |
 | :--- | :--- | :---: |
-| **🌐 Finance OS (Web, PWA & App Android)** | Aplicação principal em produção com autenticação (incl. Google Password Manager), **Assistente Financeiro 100% local**, sincronização multi-dispositivo, app Android nativo (Capacitor 9) e conformidade LGPD. | [osfinance.com.br](https://www.osfinance.com.br/) |
+| **🌐 Finance OS (Web, PWA & App Android)** | Aplicação principal em produção com autenticação (incl. Google Password Manager), **Assistente Financeiro 100% local**, **Tutorial Guiado de primeiro acesso**, sincronização multi-dispositivo, app Android nativo (Capacitor 9) e conformidade LGPD. | [osfinance.com.br](https://www.osfinance.com.br/) |
 | **✨ Finance-OS-LP (Landing Page)** | Landing page institucional com **Preview Interativo** da v3.0 (incluindo o Assistente Local), motor de temas ao vivo, visão dos 40 controles de segurança e FAQ. | [Deploy](https://finance-sos.github.io/Finance-OS-LP/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS-LP) |
-| **⚙️ `.github` (Perfil da Organização)** | Repositório especial da organização contendo o perfil público, identidade visual e documentos compartilhados. | [Repositório](https://github.com/Finance-SOS/.github) |
+| **📱 Finance-OS-Releases (APK & Roadmap)** | Hub público de distribuição do **APK Android oficial** com verificação `SHA256SUMS.txt`, roadmap público e canal de feedback/issues. | [Última Release](https://github.com/Finance-SOS/Finance-OS-Releases/releases/latest) &bull; [Código](https://github.com/Finance-SOS/Finance-OS-Releases) |
+| **📚 Finance-OS-Docs (Documentação)** | Central de ajuda oficial (VitePress) com guias de Caixa ao vivo, importação CSV/OFX, comandos do Assistente Local, Android/PWA e LGPD. | [Docs](https://finance-sos.github.io/Finance-OS-Docs/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS-Docs) |
+| **📡 Finance-OS-Status (Monitoramento)** | Status page pública 24/7 (Upptime) monitorando disponibilidade e latência do app, rotas LGPD, `assetlinks.json`, LP e Docs. | [Status](https://finance-sos.github.io/Finance-OS-Status/) &bull; [Código](https://github.com/Finance-SOS/Finance-OS-Status) |
+| **🧪 Finance-OS-E2E (Testes Playwright)** | Suíte automatizada End-to-End em navegador real (Desktop + Mobile Pixel 7) validando segurança, LP e regressões visuais. | [Repositório](https://github.com/Finance-SOS/Finance-OS-E2E) |
+| **⚙️ `.github` (Perfil da Organização)** | Repositório especial da organização contendo perfil público, banners e políticas comunitárias (`SECURITY.md`, `CONTRIBUTING.md`, templates). | [Repositório](https://github.com/Finance-SOS/.github) |
 
 ---
 
@@ -92,7 +96,7 @@ Nosso objetivo é substituir planilhas complexas por uma experiência moderna, r
 
 - **Arquitetura unificada:** uma única camada de serviços, validação, criptografia e modelos compartilhada entre o servidor **Express 5** e as **12 funções serverless na Vercel**.
 - **Mobile nativo & automação:** app **Android (Capacitor 9)** com bundle embarcado offline-first, integração ao **Android Credential Manager**, otimização **R8** e builds/releases automatizados com `SHA256SUMS.txt` via GitHub Actions.
-- **Qualidade contínua:** TypeScript `strict: true`, suíte automatizada com **Vitest (27 arquivos / 172 testes)** e pipeline de CI com auditoria periódica de vulnerabilidades (`0 vulnerabilities`).
+- **Qualidade contínua:** TypeScript `strict: true`, suíte unitária com **Vitest (36 arquivos / 235 testes)**, testes End-to-End com **Playwright** (`Finance-OS-E2E`) e pipeline de CI com auditoria periódica de vulnerabilidades (`0 vulnerabilities`).
 
 ---
 
@@ -115,6 +119,14 @@ Levamos a proteção dos dados financeiros a sério. Caso encontre qualquer vuln
   &nbsp;&nbsp;
   <a href="https://finance-sos.github.io/Finance-OS-LP/" target="_blank">
     <img src="https://img.shields.io/badge/Testar_Preview_Interativo-059669?style=for-the-badge&logo=sparkles&logoColor=white" alt="Testar Preview Interativo" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Finance-SOS/Finance-OS-Releases/releases/latest" target="_blank">
+    <img src="https://img.shields.io/badge/Baixar_APK_Android-22A3A6?style=for-the-badge&logo=android&logoColor=white" alt="Baixar APK Android" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://finance-sos.github.io/Finance-OS-Docs/" target="_blank">
+    <img src="https://img.shields.io/badge/Central_de_Ajuda-0F4D57?style=for-the-badge&logo=bookstack&logoColor=white" alt="Central de Ajuda" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/rafaelmm16" target="_blank">
