@@ -20,13 +20,13 @@
       <img src="https://img.shields.io/badge/Landing_Page-Preview_Interativo-059669?style=flat-square&logo=sparkles&logoColor=white&labelColor=0D262E" alt="Landing Page com Preview Interativo" />
     </a>
     &nbsp;
-    <img src="https://img.shields.io/badge/Versão-v3.0.0-22A3A6?style=flat-square&labelColor=0D262E" alt="Versão v3.0.0" />
+    <img src="https://img.shields.io/badge/Vers%C3%A3o-v3.0.0-22A3A6?style=flat-square&labelColor=0D262E" alt="Versão v3.0.0" />
     &nbsp;
     <img src="https://img.shields.io/badge/Plataformas-Web_%C2%B7_PWA_%C2%B7_Android-38BDF8?style=flat-square&logo=android&logoColor=white&labelColor=0D262E" alt="Web, PWA e App Android Nativo" />
     &nbsp;
     <img src="https://img.shields.io/badge/Assistente-100%25_Local_%26_Offline-0EA5E9?style=flat-square&logo=dependabot&logoColor=white&labelColor=0D262E" alt="Assistente Financeiro 100% Local" />
     &nbsp;
-    <img src="https://img.shields.io/badge/Segurança_%26_LGPD-40_Controles-10B981?style=flat-square&logo=shield&logoColor=white&labelColor=0D262E" alt="40 Controles de Segurança e LGPD" />
+    <img src="https://img.shields.io/badge/Seguran%C3%A7a_%26_LGPD-40_Controles-10B981?style=flat-square&logo=shield&logoColor=white&labelColor=0D262E" alt="40 Controles de Segurança e LGPD" />
   </p>
 
   <!-- Banner de Comunidade: Visualizações, Estrelas e Seguidores -->
