@@ -62,9 +62,9 @@ Nosso objetivo é substituir planilhas complexas por uma experiência moderna, r
 | :--- | :--- |
 | **📊 Painel em Bento Grid & Caixa ao Vivo** | 4 KPIs em vidro fosco com sparklines, saldo real no cabeçalho somando meses anteriores (*carryover*), liquidação automática de receitas no vencimento, medidor radial de quitação/orçamento e evolução semestral. |
 | **🤖 Assistente Financeiro 100% Local** | Chat interativo processado integralmente no dispositivo (zero API externa, privacidade total): responde sobre saldo, gastos, vencimentos, orçamentos e parcelamentos, **lança faturas/receitas por texto** com cartão de revisão, simula compras parceladas e gera dicas personalizadas. |
-| **🧾 Faturas, Receitas, Compras & Metas** | Lançamentos à vista, fixos e parcelados até 240x com mapa de alívio mensal, importação de extratos **CSV e OFX** com detecção de duplicadas, ações em lote com *Desfazer (Undo)*, simulador de compras futuras e desafios de metas de economia. |
+| **🧾 Faturas, Receitas, Compras & Metas** | Lançamentos à vista, fixos e parcelados até 240x com mapa de alívio mensal, importação de extratos **CSV e OFX** com detecção de duplicadas, ações em lote com *Desfazer (Undo)*, simulador de compras futuras e metas de economia com **previsão de alcance, prazo alvo e sugestão inteligente alinhada aos blocos**. |
 | **📱 App Android Nativo, PWA & Sync em Tempo Real** | Sincronização diferencial automática (**Desktop ↔ Mobile**) via `GET /api/sync` com retry por domínio, busca global (`Ctrl+K`), fila offline PWA e **App Android (Capacitor 9)** com bundle embarcado offline-first, Edge-to-Edge, feedback háptico, SplashScreen nativa e **Android Credential Manager** (sincronização de senhas Google). |
-| **🎨 Personalização Completa** | Modo Claro (*Ice-Mist*) e Escuro (*Deep Ocean Slate*), 5 paletas oficiais (*Ocean Teal*, *Esmeralda*, *Azul Petróleo*, *Bordô*, *Ocre Dourado*) + seletor HEX livre, **8 avatares SVG** e Modo Privacidade em 1 clique. |
+| **🎨 Personalização Completa** | Modo Claro (*Pearl Alabaster*) e Escuro (*Obsidian Graphite*), 5 paletas oficiais (*Ocean Teal*, *Esmeralda*, *Azul Petróleo*, *Bordô*, *Ocre Dourado*) + seletor HEX livre, **8 avatares SVG** e Modo Privacidade em 1 clique. |
 | **🛡️ Segurança & Conformidade LGPD** | **40 controles implementados**: JWT `HS256` com `tokenVersion` validado em banco, lockout atômico contra força bruta, criptografia **AES-256-GCM**, integração segura via Digital Asset Links, limpeza total de cache e histórico do chat ao sair, CSP/HSTS, sanitização anti-NoSQL Injection, exportação JSON e exclusão definitiva de conta. |
 
 ---
@@ -96,7 +96,7 @@ Nosso objetivo é substituir planilhas complexas por uma experiência moderna, r
 
 - **Arquitetura unificada:** uma única camada de serviços, validação, criptografia e modelos compartilhada entre o servidor **Express 5** e as **12 funções serverless na Vercel**.
 - **Mobile nativo & automação:** app **Android (Capacitor 9)** com bundle embarcado offline-first, integração ao **Android Credential Manager**, otimização **R8** e builds/releases automatizados com `SHA256SUMS.txt` via GitHub Actions.
-- **Qualidade contínua:** TypeScript `strict: true`, suíte unitária com **Vitest (36 arquivos / 235 testes)**, testes End-to-End com **Playwright** (`Finance-OS-E2E`) e pipeline de CI com auditoria periódica de vulnerabilidades (`0 vulnerabilities`).
+- **Qualidade contínua:** TypeScript `strict: true`, suíte unitária com **Vitest (36 arquivos / 239 testes)**, testes End-to-End com **Playwright** (`Finance-OS-E2E`) e pipeline de CI com auditoria periódica de vulnerabilidades (`0 vulnerabilities`).
 
 ---
 
